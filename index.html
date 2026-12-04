@@ -52,23 +52,29 @@
       margin: 16px 0 0;
       text-align: justify;
     }
-    nav.top-nav {
+   nav.top-nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 20px;
-      padding: 10px 0;
+      gap: 10px;
+      padding: 12px 0;
       margin-bottom: 24px;
       border-bottom: 1px solid var(--border);
-      font-size: 1.05rem;
+      font-size: 1rem;
     }
     nav.top-nav a {
+      display: inline-block;
+      padding: 5px 14px;
+      background: var(--surface);
       color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 5px;
       text-decoration: none;
-      padding-bottom: 2px;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
     nav.top-nav a:hover {
-      color: var(--accent);
-      border-bottom: 1px solid var(--accent);
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
       text-decoration: none;
     }
     section {
