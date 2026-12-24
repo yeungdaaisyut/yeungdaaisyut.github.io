@@ -46,7 +46,55 @@ repo_trophies:
   theme_light: flat # https://github.com/ryo-ma/github-profile-trophy
   theme_dark: gitdimmed # https://github.com/ryo-ma/github-profile-trophy
 
-# External service URLs for repository page
+# External service URLs for repositor你说得对：**`assets` 下没有 `css`，所以 `assets/css/custom.scss` 这个路径不适用于你的当前仓库结构。** 我之前给的第三步路径不准确，需要纠正。
+
+而且“这样设置就一定被正确覆盖运行”也不能保证。`al-folio v1.x` 的样式入口在 `al-folio-core` gem 里，不在你仓库的 `assets/css`。所以：
+
+- 你创建 `_sass/_themes.scss`、`_sass/_variables.scss`、`_sass/_custom.scss` 是否生效，**取决于 gem 的入口 CSS 是否 import 了这些同名文件**；
+- 如果 gem 没 import，或者变量名不对，文件就不会被加载，颜色/字体当然没反应；
+- 你之前看到 Prettier 红叉，只是这些文件格式不合规范，不代表它们被加载了。
+
+### 现在最可靠的排查顺序
+
+**1. 先查 `_config.yml` 里有没有 `theme_color` 或 `al_folio` 相关配置**  
+在仓库根目录打开 `_config.yml`，搜索：
+
+```text
+theme_color
+al_folio
+accent
+```
+
+如果官方提供 `theme_color`，优先改配置，不是改 SCSS。这是最稳的入口。
+
+**2. 查 `docs/CUSTOMIZE.md` 的 “Changing theme color” / “Customizing styles”**  
+你的 README 里明确写了 `docs/CUSTOMIZE.md` 有 "Changing theme color"。打开它，看它指定的自定义文件路径。不要猜 `assets/css/custom.scss`，按文档来。
+
+**3. 根目录 `_sass` 还有没有用？**  
+**有用，但只在这些文件被 gem 入口 import 时才有用。**  
+Jekyll 会优先用站点的 `_sass` 同名文件覆盖 gem 的 `_sass`；但如果 gem 的 `assets/css/main.scss` 没有 `@import "custom"` / `@import "themes"` 之类的入口，你新建的文件就是“孤岛”，不会被加载。  
+所以现在不要再堆 `_custom.scss`、`_custom-theme.scss`、`_themes.scss`、`_variables.scss` 了，先确认官方入口。
+
+**4. 如果确实需要自定义 CSS，强制加载的办法**  
+可以在仓库里创建 `assets/css/custom.css`（注意是 `assets/css` 目录，不是 `assets` 下已有子目录；目录可以新建），然后在可覆盖的模板/head 中引入。但这个要看你仓库有没有可覆盖的 `_includes/head.html`；如果 head 也在 gem 里，本地覆盖风险较大，需要完整复制原 head 再追加，不建议盲做。先走官方配置/文档。
+
+**5. 关于 Minimal 字体**  
+GitHub Pages `Minimal` 主题实际字体栈是：
+
+```text
+"Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif
+```
+
+我前面说只用 Helvetica Neue 不够准确。要完全一致，需要引入 Noto Sans，并把字体栈设成上面这个。但同样，先确认自定义 CSS 被加载，再谈字体。
+
+### 结论
+
+- `assets/css/custom.scss` 路径不适用，因为 `assets` 下没有 `css`，CSS 入口在 gem。
+- 根目录 `_sass` 文件可能有用，但只有在 gem 的入口 import 它们时才生效；没被 import 就只是孤岛。
+- 最稳的是先查 `_config.yml` 的 `theme_color` 和 `docs/CUSTOMIZE.md` 的官方说明。
+- Prettier 红叉只是格式问题，不是“颜色一定已生效”。
+
+你可以把 `_config.yml` 里所有含 `theme_color`/`color`/`al_folio` 的段落，以及 `docs/CUSTOMIZE.md` 里 “Changing theme color” 那段贴出来，我帮你确定到底该改哪个文件。y page
 # To use a different instance or service for displaying GitHub stats and trophies,
 # update these URLs. These are used in the repository templates.
 external_services:
@@ -534,7 +582,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css?family=Noto+Sans:400,400i,700,700i|Noto+Serif:400,400i,700,700i|Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:
