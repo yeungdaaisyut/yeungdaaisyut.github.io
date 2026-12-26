@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Department of Asian Studies, Palacký University Olomouc</a>. · Linguist
+subtitle: <a href='#'>Department of Asian Studies, Palacký University Olomouc</a> · Linguist
 
 profile:
   align: right
@@ -12,7 +12,7 @@ profile:
     <p>office 233</p>
     <p>Katedra asijských studií FF UP
     tř. Svobody 26</p>
-    <p>779 00 Olomouc, Czech Republic</p>
+    <p>779 00 Olomouc, Czechia</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
