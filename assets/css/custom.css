@@ -3,19 +3,10 @@
   --global-hover-color: #4338ca;
 }
 
-body,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-em,
-div,
-span,
-strong {
-  font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+@layer base {
+  body {
+    font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
 }
 
 .social .contact-icons img[src*="bilibili"] {
