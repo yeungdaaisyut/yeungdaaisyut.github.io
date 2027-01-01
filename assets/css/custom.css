@@ -1108,3 +1108,9 @@ html[data-theme="dark"] .fw-kpi-value {
 article strong {
   font-weight: 700 !important;
 }
+
+.social .contact-icons {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
