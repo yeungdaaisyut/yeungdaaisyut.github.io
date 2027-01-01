@@ -3,14 +3,1101 @@
   --global-hover-color: #4338ca;
 }
 
-@layer base {
-  body {
-    font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+/* 全站衬线字体 */
+html,
+body,
+.post,
+.post-title,
+.navbar,
+footer,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+a {
+  font-family:
+    "Noto Serif",
+    "Liberation Serif",
+    "DejaVu Serif",
+    Georgia,
+    "Times New Roman",
+    serif !important;
+}
+
+/* 恢复 Font Awesome / Academicons 图标字体（必须带 !important 压过上方规则） */
+.fa,
+.fa-solid,
+.fa-brands,
+[class^="fa-"],
+[class*=" fa-"] {
+  font-family: "Font Awesome 7 Free", "Font Awesome 6 Free", "Font Awesome 5 Free" !important;
+  font-weight: 900;
+}
+.fa-brands {
+  font-family: "Font Awesome 7 Brands", "Font Awesome 6 Brands", "Font Awesome 5 Brands" !important;
+}
+
+.ai,
+[class^="ai-"],
+[class*=" ai-"] {
+  font-family: "Academicons" !important;
+}
+
+/* 社交图标行对齐 */
+.social .contact-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.social .contact-icons a {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+.social .contact-icons a[title="Bilibili"],
+.social .contact-icons a[title="Bilibili"] svg,
+.social .contact-icons a[title="Bilibili"] image {
+  width: 0.95em !important;
+  height: 0.95em !important;
+  transform: translateY(0.02em) !important;
+}
+
+/* 顶部导航菜单首字母大写 */
+.navbar .navbar-nav .nav-link {
+  text-transform: capitalize;
+}
+
+/* About 页面主标题（First Name + Last Name）统一加粗 */
+.post .post-header .post-title {
+  font-weight: 700 !important;
+}
+
+/* 非首页左上角导航栏品牌名（First Name + Last Name）统一加粗 */
+.navbar .navbar-brand,
+.navbar .navbar-brand * {
+  font-weight: 700 !important;
+}
+
+/* Publications 页面：高亮作者名去掉下划线，改为加粗 */
+.publications ol.bibliography li .author em {
+  font-style: normal;
+  font-weight: 700 !important;
+  border-bottom: none !important;
+  text-decoration: none !important;
+}
+
+/* Mentorship 页面 more_info 中的链接强制使用主题色 */
+
+.post .profile .more-info a,
+.post .profile .more-info a strong {
+  color: var(--global-theme-color) !important;
+}
+
+/* Mentorship 页面：仅将 ygy.png 往下挪约一行（可按需微调数值） */
+
+/* Research Interests 浮动标签：紧凑字号 + 蓝紫/鸢尾紫邻近配色 */
+.research-interests {
+  margin-top: 1.35rem;
+}
+
+.ri-group {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  margin-bottom: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.ri-label {
+  min-width: 7.2rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--global-text-color-light, #666);
+}
+
+.ri-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.ri-tag {
+  display: inline-block;
+  padding: 0.16rem 0.56rem;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  border-radius: 999px;
+  border: 1px solid rgba(128, 128, 128, 0.24);
+  background-color: rgba(128, 128, 128, 0.08);
+  color: var(--global-text-color, #222);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.ri-tag:hover {
+  transform: translateY(-1.5px);
+  box-shadow: 0 3px 8px rgba(71, 97, 181, 0.14);
+}
+
+/* Core：鸢尾紫/紫罗兰（与 #4761B5 邻近但错开正靛蓝） */
+.ri-core {
+  background-color: rgba(107, 92, 231, 0.13);
+  border-color: rgba(107, 92, 231, 0.38);
+  color: #5646d6;
+  font-weight: 600;
+}
+
+/* Language Focus：偏柔的薰衣草/长春花蓝紫（衔接 #7D99D7 与 Core） */
+.ri-lang {
+  background-color: rgba(125, 137, 224, 0.12);
+  border-color: rgba(125, 137, 224, 0.32);
+  color: #4f5fb8;
+}
+
+/* Secondary：保留原有中性灰 */
+.ri-sec {
+  background-color: rgba(128, 128, 128, 0.09);
+  border-color: rgba(128, 128, 128, 0.22);
+  color: var(--global-text-color-light, #555);
+}
+
+html[data-theme="dark"] .ri-core {
+  background-color: rgba(148, 134, 255, 0.18);
+  border-color: rgba(148, 134, 255, 0.42);
+  color: #c8bfff;
+}
+
+html[data-theme="dark"] .ri-lang {
+  background-color: rgba(143, 161, 240, 0.15);
+  border-color: rgba(143, 161, 240, 0.35);
+  color: #bcc8ff;
+}
+
+html[data-theme="dark"] .ri-sec {
+  background-color: rgba(180, 180, 195, 0.12);
+  border-color: rgba(180, 180, 195, 0.24);
+  color: #c2c6d4;
+}
+
+/* Language Skills：Reading 专属标签 */
+.ri-read {
+  background-color: transparent;
+  border: 1px dashed rgba(107, 92, 231, 0.35);
+  color: var(--global-text-color, #222);
+}
+
+html[data-theme="dark"] .ri-read {
+  border-color: rgba(148, 134, 255, 0.38);
+  color: #d6d2f8;
+}
+
+/* ===== About 页面底部社交图标栏 ===== */
+
+/* 1. 所有图标缩小成约原来的一半大小 */
+.social .contact-icons a {
+  font-size: 2rem !important;      /* al-folio 默认约为 4rem */
+  margin: 0 0.45rem;
+  vertical-align: middle;
+}
+
+.social .contact-icons a img,
+.social .contact-icons a svg {
+  width: 1.85rem !important;
+  height: 1.85rem !important;
+  vertical-align: middle;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+/* 2. 小电视（Bilibili / 自定义图片图标）适配暗色模式 */
+html[data-theme="dark"] .social .contact-icons a img,
+html[data-theme="dark"] .social .contact-icons a svg {
+  filter: brightness(0) invert(1); /* 把深色线条反转为白色 */
+}
+
+/* 3. 鼠标悬停时：普通图标变主题色 */
+.social .contact-icons a:hover {
+  color: var(--global-theme-color) !important;
+}
+
+/* 4. 鼠标悬停时：小电视图片/SVG 也变成接近蓝紫主题色 */
+.social .contact-icons a:hover img,
+.social .contact-icons a:hover svg {
+  /* 将图标染成接近 #4761B5 / var(--global-theme-color) 的蓝紫色 */
+  filter: brightness(0) saturate(100%) invert(34%) sepia(56%) saturate(1100%) hue-rotate(202deg) brightness(92%) contrast(90%);
+}
+
+/* 暗色模式下：小电视悬停变青蓝色 #36B0CE（兼容 filter 与 mask 两种写法） */
+
+.software-skills {
+  margin-top: 1.8rem;
+}
+
+.software-skills .ri-note {
+  margin: -0.25rem 0 0.7rem 0;
+  font-size: 0.82rem;
+  color: var(--global-text-color-light, #666);
+}
+
+/* 科技感青蓝/钢蓝：区分于 Research/Language 的蓝紫与灰 */
+.ri-tech {
+  background-color: rgba(29, 132, 168, 0.11);
+  border-color: rgba(29, 132, 168, 0.34);
+  color: #166987;
+}
+
+.ri-tech-strong {
+  background-color: rgba(23, 110, 158, 0.16);
+  border-color: rgba(23, 110, 158, 0.45);
+  color: #11557c;
+  font-weight: 600;
+}
+
+.ri-tech-soft {
+  background-color: rgba(77, 138, 168, 0.08);
+  border-color: rgba(77, 138, 168, 0.25);
+  color: #356780;
+}
+
+.ri-tech-link {
+  text-decoration: none;
+  background-color: rgba(29, 132, 168, 0.12);
+  border-color: rgba(29, 132, 168, 0.45);
+  color: #156582;
+}
+
+html[data-theme="dark"] .ri-tech {
+  background-color: rgba(54, 176, 206, 0.14);
+  border-color: rgba(54, 176, 206, 0.36);
+  color: #8ee3f5;
+}
+
+html[data-theme="dark"] .ri-tech-strong {
+  background-color: rgba(73, 194, 217, 0.22);
+  border-color: rgba(73, 194, 217, 0.52);
+  color: #bdf1fa;
+  font-weight: 600;
+}
+
+html[data-theme="dark"] .ri-tech-soft {
+  background-color: rgba(92, 166, 194, 0.11);
+  border-color: rgba(92, 166, 194, 0.28);
+  color: #a9d5e6;
+}
+
+html[data-theme="dark"] .ri-tech-link {
+  background-color: rgba(54, 176, 206, 0.16);
+  border-color: rgba(73, 194, 217, 0.5);
+  color: #a6ecfa;
+}
+
+/* talks 页面：每条 talk 的外观样式 */
+.talk-section-heading {
+  margin-top: 1.75rem;
+  margin-bottom: 0.9rem;
+  font-size: 1.35rem;
+}
+
+.talk-item {
+  position: relative;
+  padding: 1rem 1.15rem 0.9rem 1.15rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--global-divider-color, rgba(128, 128, 128, 0.22));
+  border-radius: 8px;
+}
+
+.talk-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.55rem;
+  border-radius: 4px 0 6px 0;
+  margin: -1rem 0 0.55rem -1.15rem;
+}
+
+.talk-badge--invited {
+  background: #9b3b7a;
+  color: #fff;
+}
+
+.talk-badge--conference {
+  background: rgba(71, 97, 181, 0.14);
+  color: #39509c;
+}
+
+.talk-badge--selected {
+  background: rgba(106, 115, 150, 0.14);
+  color: #4f5775;
+}
+
+.talk-meta {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.talk-date {
+  flex: 0 0 5.6rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--global-text-color-light, #666);
+}
+
+.talk-body {
+  flex: 1;
+  min-width: 0;
+}
+
+html[data-theme="dark"] .talk-badge--invited {
+  background: #c95ca3;
+  color: #161018;
+}
+
+html[data-theme="dark"] .talk-badge--conference {
+  background: rgba(125, 153, 215, 0.2);
+  color: #b7cbf7;
+}
+
+html[data-theme="dark"] .talk-badge--selected {
+  background: rgba(164, 174, 204, 0.16);
+  color: #cfd6eb;
+}
+
+/* Teaching + Mentorship 浮动方块切换与条目 */
+.tm-switch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.6rem 0;
+}
+
+.tm-card-tab {
+  text-align: left;
+  padding: 0.95rem 1.15rem;
+  border-radius: 10px;
+  border: 1px solid rgba(71, 97, 181, 0.25);
+  background: rgba(125, 153, 215, 0.08);
+  color: var(--global-text-color, #222);
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.tm-card-tab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(71, 97, 181, 0.12);
+}
+
+.tm-card-tab.is-active {
+  border-color: #4761b5;
+  background: rgba(71, 97, 181, 0.14);
+  box-shadow: 0 6px 18px rgba(71, 97, 181, 0.16);
+}
+
+.tm-card-title {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.tm-card-sub {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--global-text-color-light, #666);
+  margin-top: 0.15rem;
+}
+
+.tm-panel {
+  display: none;
+}
+
+.tm-panel.is-active {
+  display: block;
+}
+
+.tm-heading {
+  font-size: 1.35rem;
+  margin-bottom: 0.6rem;
+}
+
+.tm-subheading {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.75rem 0;
+}
+
+.tm-lead {
+  font-size: 0.92rem;
+  color: var(--global-text-color-light, #555);
+  margin-bottom: 1rem;
+}
+
+.tm-item {
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 0.85rem;
+  border: 1px solid var(--global-divider-color, rgba(128, 128, 128, 0.22));
+  border-radius: 8px;
+}
+
+.tm-item--highlight {
+  border-color: rgba(71, 97, 181, 0.42);
+  background: rgba(125, 153, 215, 0.06);
+}
+
+.tm-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.12rem 0.52rem;
+  border-radius: 999px;
+  margin-bottom: 0.45rem;
+}
+
+.tm-tag--teach {
+  background: rgba(71, 97, 181, 0.16);
+  color: #354b96;
+}
+
+.tm-tag--ta {
+  background: rgba(128, 128, 128, 0.14);
+  color: var(--global-text-color-light, #555);
+}
+
+.tm-tag--lead {
+  background: rgba(107, 92, 231, 0.14);
+  color: #5646d6;
+}
+
+.tm-meta {
+  display: flex;
+  gap: 0.85rem;
+  align-items: baseline;
+}
+
+.tm-period {
+  flex: 0 0 7.5rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--global-text-color-light, #666);
+}
+
+.tm-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.tm-note {
+  margin: 0.35rem 0 0 0;
+  font-size: 0.86rem;
+  color: var(--global-text-color-light, #666);
+}
+
+html[data-theme="dark"] .tm-card-tab.is-active {
+  border-color: #36b0ce;
+  background: rgba(54, 176, 206, 0.16);
+}
+
+html[data-theme="dark"] .tm-item--highlight {
+  border-color: rgba(54, 176, 206, 0.42);
+  background: rgba(54, 176, 206, 0.08);
+}
+
+html[data-theme="dark"] .tm-tag--teach {
+  background: rgba(54, 176, 206, 0.2);
+  color: #9be7f7;
+}
+
+html[data-theme="dark"] .tm-tag--lead {
+  background: rgba(148, 134, 255, 0.2);
+  color: #cfc8ff;
+}
+
+@media (max-width: 640px) {
+  .tm-switch {
+    grid-template-columns: 1fr;
+  }
+  .tm-meta {
+    flex-direction: column;
+    gap: 0.2rem;
   }
 }
 
-.social .contact-icons img[src*="bilibili"] {
-  height: 1em;
-  width: 1em;
-  vertical-align: 0.15em;
+/* Mentorship 浅色圆角浮动大卡片 */
+.mentor-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.mentor-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: 18px;
+  border: 1px solid transparent;
+  box-shadow: 0 8px 24px rgba(24, 39, 75, 0.06);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.mentor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(24, 39, 75, 0.11);
+}
+
+/* 左右交替（对应原 profiles 的 align: left / right） */
+.mentor-card--right {
+  flex-direction: row-reverse;
+}
+
+.mentor-card--left {
+  flex-direction: row;
+}
+
+.mentor-card__media {
+  flex: 0 0 148px;
+}
+
+.mentor-card__img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  object-fit: cover;
+}
+
+.mentor-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.mentor-card__body > :last-child {
+  margin-bottom: 0;
+}
+
+/* 1. 柔和靛蓝/蓝紫（呼应 #4761B5 / #7D99D7） */
+.mentor-card--indigo {
+  background-color: #eef2fc;
+  border-color: rgba(71, 97, 181, 0.22);
+}
+
+/* 2. 浅青蓝/冰蓝（与靛蓝和谐且错开） */
+.mentor-card--teal {
+  background-color: #eaf6f9;
+  border-color: rgba(54, 176, 206, 0.26);
+}
+
+/* 3. 浅灰（第三张保持克制） */
+.mentor-card--muted {
+  background-color: #f3f4f6;
+  border-color: rgba(107, 114, 128, 0.2);
+}
+
+/* 暗色模式：压低底色亮度，保留三档区分度 */
+html[data-theme="dark"] .mentor-card {
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+}
+
+html[data-theme="dark"] .mentor-card:hover {
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] .mentor-card--indigo {
+  background-color: rgba(71, 97, 181, 0.16);
+  border-color: rgba(125, 153, 215, 0.34);
+}
+
+html[data-theme="dark"] .mentor-card--teal {
+  background-color: rgba(54, 176, 206, 0.15);
+  border-color: rgba(73, 194, 217, 0.34);
+}
+
+html[data-theme="dark"] .mentor-card--muted {
+  background-color: rgba(148, 163, 184, 0.11);
+  border-color: rgba(148, 163, 184, 0.22);
+}
+
+@media (max-width: 700px) {
+  .mentor-card,
+  .mentor-card--right,
+  .mentor-card--left {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.15rem 1.25rem;
+  }
+
+  .mentor-card__media {
+    flex: none;
+    width: 120px;
+  }
+}
+
+/* Fieldwork 页：仿 projects 双栏卡片网格 */
+.fw-section-title {
+  margin: 1.6rem 0 0.95rem 0;
+  font-size: 1.35rem;
+}
+
+.fw-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.8rem;
+}
+
+.fw-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--global-divider-color, rgba(128, 128, 128, 0.22));
+  background: var(--global-card-bg-color, transparent);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.fw-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(71, 97, 181, 0.45);
+  box-shadow: 0 10px 24px rgba(24, 39, 75, 0.1);
+  text-decoration: none;
+}
+
+.fw-card__thumb {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(71, 97, 181, 0.08);
+  color: var(--global-text-color-light, #666);
+  font-size: 0.85rem;
+}
+
+.fw-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fw-card__body {
+  padding: 0.95rem 1.1rem 1.05rem 1.1rem;
+}
+
+.fw-card__meta {
+  font-size: 0.78rem;
+  color: var(--global-text-color-light, #666);
+  margin-bottom: 0.25rem;
+}
+
+.fw-card__title {
+  margin: 0 0 0.35rem 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.fw-card__desc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--global-text-color-light, #555);
+}
+
+html[data-theme="dark"] .fw-card:hover {
+  border-color: rgba(54, 176, 206, 0.55);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .fw-card__thumb {
+  background: rgba(54, 176, 206, 0.12);
+}
+
+@media (max-width: 720px) {
+  .fw-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Fieldwork index & detail polish */
+.fw-section-title {
+  margin-top: 2.25rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid rgba(71, 97, 181, 0.22);
+  letter-spacing: 0.01em;
+}
+
+.fw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.fw-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none !important;
+  color: inherit !important;
+  border: 1px solid rgba(71, 97, 181, 0.16);
+  background: var(--global-card-bg-color, rgba(255, 255, 255, 0.72));
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.24s ease,
+              border-color 0.24s ease;
+}
+
+.fw-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(71, 97, 181, 0.55);
+  box-shadow: 0 14px 28px rgba(71, 97, 181, 0.14);
+}
+
+.fw-card__thumb {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: rgba(71, 97, 181, 0.06);
+}
+
+.fw-card__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.fw-card:hover .fw-card__thumb img {
+  transform: scale(1.035);
+}
+
+.fw-card__body {
+  padding: 1rem 1.15rem 1.2rem;
+}
+
+.fw-card__meta {
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4761B5;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.fw-card__title {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.fw-card__desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  opacity: 0.85;
+}
+
+/* Detail pages */
+.fw-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.35rem;
+}
+
+.fw-meta-item {
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(71, 97, 181, 0.18);
+  background: rgba(71, 97, 181, 0.04);
+}
+
+.fw-meta-item span {
+  display: block;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+}
+
+.fw-meta-item strong,
+.fw-meta-item a {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.fw-hero-banner {
+  margin: 0 0 1.5rem;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(71, 97, 181, 0.18);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+
+.fw-hero-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.fw-prose-callout {
+  padding: 1.1rem 1.3rem;
+  margin-bottom: 1.75rem;
+  border-left: 3.5px solid #4761B5;
+  border-radius: 0 10px 10px 0;
+  background: rgba(71, 97, 181, 0.05);
+}
+
+.fw-prose-callout p {
+  margin: 0;
+  line-height: 1.75;
+}
+
+.fw-en-sub {
+  margin-top: 0.65rem !important;
+  font-size: 0.9rem;
+  opacity: 0.78;
+}
+
+.fw-subhead {
+  margin: 1.8rem 0 0.9rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.fw-syllabus {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.fw-syllabus__item {
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  border: 1px solid rgba(128, 128, 128, 0.22);
+}
+
+.fw-syllabus__speaker {
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  color: #4761B5;
+}
+
+.fw-syllabus__item p {
+  margin: 0;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.fw-media-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-top: 0.75rem;
+}
+
+.fw-media-card {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.22);
+  background: var(--global-card-bg-color, transparent);
+}
+
+.fw-media-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.fw-media-card figcaption {
+  padding: 0.6rem 0.85rem;
+  font-size: 0.85rem;
+  text-align: center;
+  opacity: 0.82;
+}
+
+@media (max-width: 680px) {
+  .fw-media-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dark theme harmonization */
+html[data-theme="dark"] .fw-section-title {
+  border-bottom-color: rgba(54, 176, 206, 0.28);
+}
+
+html[data-theme="dark"] .fw-card {
+  border-color: rgba(54, 176, 206, 0.2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+
+html[data-theme="dark"] .fw-card:hover {
+  border-color: rgba(54, 176, 206, 0.65);
+  box-shadow: 0 14px 30px rgba(54, 176, 206, 0.14);
+}
+
+html[data-theme="dark"] .fw-card__meta,
+html[data-theme="dark"] .fw-syllabus__speaker {
+  color: #36B0CE;
+}
+
+html[data-theme="dark"] .fw-meta-item {
+  border-color: rgba(54, 176, 206, 0.24);
+  background: rgba(54, 176, 206, 0.07);
+}
+
+html[data-theme="dark"] .fw-prose-callout {
+  border-left-color: #36B0CE;
+  background: rgba(54, 176, 206, 0.08);
+}
+
+/* LINSSE 卡片图片手动微调（起始值） */
+.fw-card__thumb--linsse img {
+  --linsse-x: 0px;       /* 左右：负=左，正=右 */
+  --linsse-y: -10%;       /* 上下：负=往上挪，正=往下挪 */
+  --linsse-scale: 1.06;  /* 大小：1 = 原尺寸，>1 放大，留出平移余量防露边 */
+
+  transform-origin: center center;
+  transform: translate(var(--linsse-x), var(--linsse-y)) scale(var(--linsse-scale));
+}
+
+/* 悬停时在原有微调基础上再略微放大，避免覆盖你的手动位置 */
+.fw-card:hover .fw-card__thumb--linsse img {
+  transform: translate(var(--linsse-x), var(--linsse-y)) scale(calc(var(--linsse-scale) + 0.03));
+}
+
+.fw-media-card__link {
+  display: block;
+  color: inherit;
+  text-decoration: none !important;
+}
+
+.fw-media-card__frame {
+  aspect-ratio: 16 / 10;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: rgba(71, 97, 181, 0.04);
+}
+
+.fw-media-card--archive .fw-media-card__frame img {
+  --archive-scale: 0.9;
+
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(var(--archive-scale));
+  transition: transform 0.22s ease;
+}
+
+.fw-media-card--archive:hover .fw-media-card__frame img {
+  transform: scale(calc(var(--archive-scale) + 0.03));
+}
+
+.fw-media-card__link:hover figcaption {
+  color: #4761B5;
+}
+
+html[data-theme="dark"] .fw-media-card__frame {
+  background: rgba(54, 176, 206, 0.06);
+}
+
+html[data-theme="dark"] .fw-media-card__link:hover figcaption {
+  color: #36B0CE;
+}
+
+.page-back-bar {
+  margin-bottom: 0.65rem;
+}
+
+.page-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #4761B5;
+  text-decoration: none;
+  padding: 0.2rem 0.55rem 0.2rem 0.35rem;
+  border-radius: 6px;
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.page-back-link:hover {
+  background-color: rgba(71, 97, 181, 0.08);
+  transform: translateX(-2px);
+  text-decoration: none;
+}
+
+html[data-theme="dark"] .page-back-link {
+  color: #36B0CE;
+}
+
+html[data-theme="dark"] .page-back-link:hover {
+  background-color: rgba(54, 176, 206, 0.12);
+}
+
+/* Vertical cover crop for Zitsadegu card */
+.fw-card__thumb--zitsadegu img {
+  object-position: 50% 50%;
+}
+
+/* Hero caption note for methodology */
+.fw-caption-note {
+  padding: 0.65rem 1rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  opacity: 0.82;
+  background: rgba(71, 97, 181, 0.04);
+}
+
+/* KPI summary strip */
+.fw-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.85rem;
+  margin: 1.25rem 0 1.6rem;
+}
+
+.fw-kpi-card {
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(71, 97, 181, 0.2);
+  background: rgba(71, 97, 181, 0.04);
+}
+
+.fw-kpi-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #4761B5;
+  line-height: 1.2;
+}
+
+.fw-kpi-label {
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  opacity: 0.85;
+}
+
+html[data-theme="dark"] .fw-caption-note,
+html[data-theme="dark"] .fw-kpi-card {
+  border-color: rgba(54, 176, 206, 0.24);
+  background: rgba(54, 176, 206, 0.07);
+}
+
+html[data-theme="dark"] .fw-kpi-value {
+  color: #36B0CE;
 }
