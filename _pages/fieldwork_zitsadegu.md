@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /fieldwork/zitsadegu/
-title: Ridang
+title: Zitsadegu
 description: Eastern Tibetic linguistic documentation (Thebo County, Gansu & online)
 nav: false
 ---
@@ -77,4 +77,21 @@ nav: false
   <figure class="fw-hero-banner" style="margin-top: 1.5rem;">
     <img src="{{ '/assets/img/fieldwork_zitsadegu_bottom.jpg' | relative_url }}" alt="Zitsadegu fieldwork archive view" loading="lazy">
   </figure>
+
+    <h3 class="fw-subhead">Funding &amp; Project Context</h3>
+  <div class="fw-syllabus">
+    <div class="fw-syllabus__item">
+      <div class="fw-syllabus__speaker"><span><a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2345184">Long-Term Nature Reserve Human Interaction</a> (NSF)</span></div>
+      <p>
+        This fieldwork contributes the linguistic and ethnographic documentation component to the U.S. National Science Foundation–funded project <em>Long-Term Nature Reserve Human Interaction</em>.
+      </p>
+      <p style="margin-top: 0.45rem;">
+        <strong>Period:</strong> 2024.06 – 2026 &nbsp;·&nbsp;
+        <strong>Role:</strong> Research Collaborator (Linguistics)
+      </p>
+      <p style="margin-top: 0.35rem; font-size: 0.92em; opacity: 0.85;">
+        <strong>Project PI:</strong> <a href="https://anthropology.washington.edu/people/jade-dalpoim-guedes">Jade d’Alpoim Guedes</a> (Environmental Archaeologist &amp; Ethnobiologist, University of Washington).
+      </p>
+    </div>
+  </div>
 </div>

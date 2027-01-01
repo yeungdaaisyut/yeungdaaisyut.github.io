@@ -2,17 +2,20 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Department of Asian Studies</a>, Palacký University Olomouc · A Linguist
+subtitle: <!-- Department of Asian Studies, Palacký University Olomouc · --> A linguist who earned a PhD in Linguistics at <a href="https://lacito.cnrs.fr/en/daai-syut-yeung_en/">CNRS-Lacito</a>-<a href="https://www.sorbonne-nouvelle.fr/ed-268-langage-et-langues-description-theorisation-transmission-3413.kjsp">Paris 3</a> in 2024.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
+    <p>(she/her) </p>
+    <!--
     <p>Office </p>
     <p>Katedra asijských studií FF UP
     tř. Svobody 26</p>
     <p>779 00 Olomouc, Czechia</p>
+    -->
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

@@ -8,6 +8,6 @@ document.addEventListener("DOMContentLoaded", function () {
   link.rel = "external nofollow noopener";
   link.target = "_blank";
   link.setAttribute("aria-label", "OSF");
-  link.innerHTML = '<svg><image xlink:href="/assets/img/osf.svg"></image></svg>';
+  link.innerHTML = '<img src="/assets/img/osf.svg" alt="OSF" style="width:100%;height:100%;object-fit:contain;display:block;">';
   container.appendChild(link);
 });
