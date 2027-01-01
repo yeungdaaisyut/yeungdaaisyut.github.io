@@ -3,7 +3,7 @@ layout: page
 title: Dzorge Tibetan Phonology
 description: A Phonological Profile and Diachronic Phonology of Dzorge Tibetan
 importance: 1
-category: early
+category: masters
 ---
 
 <div class="fw-detail">
@@ -21,6 +21,17 @@ category: early
       </p>
     </div>
   </div>
+
+  <figure style="width: 85%; max-width: 100%; margin: 0 auto 1.75rem auto; text-align: center;">
+    <img
+      src="{{ '/assets/img/dzorge_head.JPG' | relative_url }}"
+      alt="Dzorge Tibetan Phonology field header"
+      style="width: 100%; height: auto; border-radius: 6px; display: block;"
+    />
+    <figcaption style="margin-top: 0.5rem; font-size: 0.88em; opacity: 0.8;">
+      Fieldwork documentation for Dzorge (Amdo Tibetan) phonological research.
+    </figcaption>
+  </figure>
 
   <blockquote style="margin: 1.25rem 0; padding: 0.75rem 1.1rem; border-left: 3px solid var(--global-theme-color, #3f51b5); background: rgba(63, 81, 181, 0.09);">
     <strong>First Class Award (2018):</strong> Awarded First Prize (university level) under the 2017 Capital Normal University Laboratory Open Fund Project scheme for <em>A Phonological Profile and Diachronic Phonology of Dzorge Tibetan</em>, yielding three publications and two conference presentations.

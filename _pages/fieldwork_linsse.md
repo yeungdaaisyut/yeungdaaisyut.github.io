@@ -28,8 +28,8 @@ nav: false
     </p>
   </div>
 
-  <figure class="fw-hero-banner">
-    <img src="{{ '/assets/img/linsse_gj_en.png' | relative_url }}" alt="LINSSE lecture banner" loading="eager">
+  <figure class="fw-hero-banner" style="width: 65%; max-width: 100%; margin: 1.25rem auto 1.75rem auto; text-align: center;">
+    <img src="{{ '/assets/img/linsse_gj_en.png' | relative_url }}" alt="LINSSE lecture banner" loading="eager" style="width: 100%; height: auto; display: block;">
   </figure>
 
   <h3 class="fw-subhead">Courses &amp; Speakers</h3>
@@ -63,19 +63,19 @@ nav: false
   </div>
 
   <h3 class="fw-subhead">Channels &amp; Archives</h3>
-  <div class="fw-media-split">
-    <figure class="fw-media-card fw-media-card--archive">
+    <div class="fw-media-split" style="gap: 1rem;">
+    <figure class="fw-media-card fw-media-card--archive" style="width: 97%; max-width: 97%; margin: 0 auto;">
       <a class="fw-media-card__link" href="https://www.youtube.com/@linsse4269/videos" target="_blank" rel="noopener noreferrer">
-        <div class="fw-media-card__frame">
-          <img src="{{ '/assets/img/linsse_Youtube.png' | relative_url }}" alt="LINSSE on YouTube" loading="lazy">
+        <div class="fw-media-card__frame" style="width: 100%;">
+          <img src="{{ '/assets/img/linsse_Youtube.png' | relative_url }}" alt="LINSSE on YouTube" loading="lazy" style="width: 97%; height: auto; margin: 0 auto; display: block;">
         </div>
         <figcaption>YouTube Archive</figcaption>
       </a>
     </figure>
-    <figure class="fw-media-card fw-media-card--archive">
+    <figure class="fw-media-card fw-media-card--archive" style="width: 97%; max-width: 97%; margin: 0 auto;">
       <a class="fw-media-card__link" href="https://space.bilibili.com/13893940?spm_id_from=333.337.0.0" target="_blank" rel="noopener noreferrer">
-        <div class="fw-media-card__frame">
-          <img src="{{ '/assets/img/linsse_bilibili.png' | relative_url }}" alt="LINSSE on Bilibili" loading="lazy">
+        <div class="fw-media-card__frame" style="width: 100%;">
+          <img src="{{ '/assets/img/linsse_bilibili.png' | relative_url }}" alt="LINSSE on Bilibili" loading="lazy" style="width: 97%; height: auto; margin: 0 auto; display: block;">
         </div>
         <figcaption>Bilibili Archive</figcaption>
       </a>

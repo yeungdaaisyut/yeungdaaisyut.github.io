@@ -5,7 +5,7 @@ permalink: /projects/
 description: Selected research grants, collaborative initiatives, and early independent projects.
 nav: true
 nav_order: 3
-display_categories: [primary, collaborative, early]
+display_categories: [primary, masters, collaborative, undergraduate]
 horizontal: false
 ---
 
