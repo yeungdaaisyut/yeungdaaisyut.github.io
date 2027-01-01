@@ -1,0 +1,53 @@
+---
+layout: default
+---
+{% if page._styles %}
+  <!-- Page/Post style -->
+  <style type="text/css">
+    {{ page._styles }}
+  </style>
+{% endif %}
+
+<div class="post">
+  {% assign clean_url = page.permalink | default: page.url %}
+{% assign parts = clean_url | split: '/' %}
+{% assign non_empty_count = 0 %}
+{% for seg in parts %}{% if seg != '' %}{% assign non_empty_count = non_empty_count | plus: 1 %}{% endif %}{% endfor %}
+{% if page.back_link != false and page.nav != true and non_empty_count >= 2 %}
+  {% if page.parent_url %}
+    {% assign parent_href = page.parent_url | relative_url %}
+  {% else %}
+    {% assign limit = parts.size | minus: 2 %}
+    {% assign parent_path = '' %}
+    {% for i in (0..limit) %}
+      {% assign s = parts[i] %}
+      {% if s != '' %}{% assign parent_path = parent_path | append: '/' | append: s %}{% endif %}
+    {% endfor %}
+    {% assign parent_href = parent_path | append: '/' | relative_url %}
+  {% endif %}
+  <nav class="page-back-bar" aria-label="Breadcrumb back navigation">
+    <a class="page-back-link" href="{{ parent_href }}" data-fallback-href="{{ parent_href }}">
+      <span aria-hidden="true">←</span><span>{{ page.back_label | default: 'Back' }}</span>
+    </a>
+  </nav>
+{% endif %}
+<header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ page.description }}</p>
+  </header>
+
+  <article>
+    {{ content }}
+  </article>
+
+  {% if page.related_publications %}
+    <h2>References</h2>
+    <div class="publications">
+      {% bibliography --cited_in_order %}
+    </div>
+  {% endif %}
+
+  {% if site.plugins contains 'al_comments' %}
+    {% include plugins/al_comments.liquid %}
+  {% endif %}
+</div>

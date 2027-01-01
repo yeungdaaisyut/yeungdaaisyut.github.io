@@ -1,0 +1,77 @@
+---
+layout: page
+permalink: /fieldwork/ridang/
+title: Ridang
+description: Eastern Tibetic linguistic documentation (Thebo County, Gansu & online)
+nav: false
+---
+
+<div class="fw-detail">
+  <div class="fw-meta-strip">
+    <div class="fw-meta-item"><span>Period</span><strong>2017 – present</strong></div>
+    <div class="fw-meta-item"><span>Field Sites</span><strong>Thebo, Gansu &amp; Online</strong></div>
+    <div class="fw-meta-item"><span>Lexicon</span><strong>4,200 entries</strong></div>
+    <div class="fw-meta-item"><span>Syntax Notes</span><strong>482 pages</strong></div>
+  </div>
+
+  <figure class="fw-hero-banner">
+    <img src="{{ '/assets/img/fieldwork_ridang_head.jpeg' | relative_url }}" alt="Intergenerational elicitation session in Ridang fieldwork" loading="eager">
+    <figcaption class="fw-caption-note">
+      (A young native speaker fluent in Mandarin assists in relaying elicitation prompts to his grandmother, a fluent elder speaker with limited or no Mandarin proficiency.)
+    </figcaption>
+  </figure>
+
+  <div class="fw-kpi-grid">
+    <div class="fw-kpi-card">
+      <div class="fw-kpi-value">4,200</div>
+      <div class="fw-kpi-label">Lexical items (incl. hundreds of verb alternations)</div>
+    </div>
+    <div class="fw-kpi-card">
+      <div class="fw-kpi-value">10 hrs</div>
+      <div class="fw-kpi-label">Audio corpus (monologues, 2- &amp; multi-party)</div>
+    </div>
+    <div class="fw-kpi-card">
+      <div class="fw-kpi-value">3 hrs</div>
+      <div class="fw-kpi-label">Transcribed &amp; labelled recordings</div>
+    </div>
+    <div class="fw-kpi-card">
+      <div class="fw-kpi-value">9 langs</div>
+      <div class="fw-kpi-label">Comparative county-wide vocabulary survey</div>
+    </div>
+  </div>
+
+  <h3 class="fw-subhead">Data Collection &amp; Corpus Breakdown</h3>
+  <div class="fw-syllabus">
+    <div class="fw-syllabus__item">
+      <div class="fw-syllabus__speaker"><span>1. Lexical Documentation</span></div>
+      <p>
+        <strong>Vocabulary corpus (4,200 words):</strong> Comprehensive lexical records including hundreds of stem and verb alternations.
+      </p>
+    </div>
+
+    <div class="fw-syllabus__item">
+      <div class="fw-syllabus__speaker"><span>2. Spontaneous Speech &amp; Transcription</span></div>
+      <p>
+        <strong>Raw audio archive (10 hours):</strong> Monologues, two-person dialogues, and multi-person conversations covering fables, daily life, local customs, history, and culture.<br>
+        <strong>Annotated subset (3 hours):</strong> Transcribed and labelled recordings prepared for phonological and discourse analysis.
+      </p>
+    </div>
+
+    <div class="fw-syllabus__item">
+      <div class="fw-syllabus__speaker"><span>3. Morphosyntactic Elicitation (482 pp. total)</span></div>
+      <p>
+        <strong>Case system examples:</strong> 18 pages of supplementary elicitation.<br>
+        <strong>Valency examples:</strong> 96 pages of supplementary elicitation.<br>
+        <strong>Auxiliary examples:</strong> 135 pages of supplementary elicitation.<br>
+        <strong>Thematic elicitation:</strong> 233 pages covering additional grammatical and semantic domains.
+      </p>
+    </div>
+
+    <div class="fw-syllabus__item">
+      <div class="fw-syllabus__speaker"><span>4. Areal &amp; Comparative Survey</span></div>
+      <p>
+        <strong>County-wide vocabulary collection:</strong> Wordlists for nine additional languages within Thebo County compiled using Sun's Affiliation Questionnaire.
+      </p>
+    </div>
+  </div>
+</div>
