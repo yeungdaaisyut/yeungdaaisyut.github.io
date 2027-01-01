@@ -1167,9 +1167,14 @@ article strong {
   color: var(--global-theme-color, #3f51b5);
 }
 
-.social .contact-icons a[href*="osf.io"] img,
-.social .contact-icons a[href*="osf.io"] svg {
-  vertical-align: middle;
-  position: relative;
-  top: 2px; /* 偏高就用正数往下压，例如 1px ~ 3px */
+.social .contact-icons {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.social .contact-icons a[href*="osf.io"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  transform: translateY(2px) !important;
 }
