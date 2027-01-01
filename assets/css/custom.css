@@ -1101,3 +1101,10 @@ html[data-theme="dark"] .fw-kpi-card {
 html[data-theme="dark"] .fw-kpi-value {
   color: #36B0CE;
 }
+
+/* Ensure strong text renders bold on project/detail/post pages */
+.fw-detail strong,
+.post-content strong,
+article strong {
+  font-weight: 700 !important;
+}
