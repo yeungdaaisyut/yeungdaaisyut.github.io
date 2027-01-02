@@ -2,20 +2,20 @@
 layout: page
 permalink: /fieldwork/zitsadegu/
 title: Zitsadegu
-description: Eastern Tibetic linguistic documentation (Thebo County, Gansu & online)
+description: Eastern Tibetic linguistic documentation (Jiuzhaigou, Sichuan)
 nav: false
 ---
 
 <div class="fw-detail">
   <div class="fw-meta-strip">
-    <div class="fw-meta-item"><span>Period</span><strong>2017 – present</strong></div>
-    <div class="fw-meta-item"><span>Field Sites</span><strong>Thebo, Gansu &amp; Online</strong></div>
-    <div class="fw-meta-item"><span>Lexicon</span><strong>4,200 entries</strong></div>
-    <div class="fw-meta-item"><span>Syntax Notes</span><strong>482 pages</strong></div>
+    <div class="fw-meta-item"><span>Period</span><strong>April 2025</strong></div>
+    <div class="fw-meta-item"><span>Field Sites</span><strong>Jiuzhaigou, Sichuan</strong></div>
+    <div class="fw-meta-item"><span>Lexicon</span><strong>2,000 words</strong></div>
+    <div class="fw-meta-item"><span>Video Archive</span><strong>5+ hrs</strong></div>
   </div>
 
   <figure class="fw-hero-banner">
-    <img src="{{ '/assets/img/fieldwork_zitsadegu_head.jpeg' | relative_url }}" alt="Intergenerational elicitation session in Ridang fieldwork" loading="eager">
+    <img src="{{ '/assets/img/fieldwork_zitsadegu_head.jpeg' | relative_url }}" alt="Fieldwork documentation session in Jiuzhaigou (Zitsadegu)" loading="eager">
     <figcaption class="fw-caption-note">
       (A young native speaker fluent in Mandarin assists in relaying elicitation prompts to his grandmother, a fluent elder speaker with limited or no Mandarin proficiency.)
     </figcaption>
@@ -23,54 +23,68 @@ nav: false
 
   <div class="fw-kpi-grid">
     <div class="fw-kpi-card">
-      <div class="fw-kpi-value">4,200</div>
-      <div class="fw-kpi-label">Lexical items (incl. hundreds of verb alternations)</div>
+      <div class="fw-kpi-value">2,000</div>
+      <div class="fw-kpi-label">Lexical items (IPA &amp; audio recordings)</div>
     </div>
     <div class="fw-kpi-card">
-      <div class="fw-kpi-value">10 hrs</div>
-      <div class="fw-kpi-label">Audio corpus (monologues, 2- &amp; multi-party)</div>
+      <div class="fw-kpi-value">~2 hrs</div>
+      <div class="fw-kpi-label">Oral discourse (life, history, religion, flora)</div>
     </div>
     <div class="fw-kpi-card">
-      <div class="fw-kpi-value">3 hrs</div>
-      <div class="fw-kpi-label">Transcribed &amp; labelled recordings</div>
+      <div class="fw-kpi-value">5+ hrs</div>
+      <div class="fw-kpi-label">Video archive (excavations, herding, festivals)</div>
     </div>
     <div class="fw-kpi-card">
-      <div class="fw-kpi-value">9 langs</div>
-      <div class="fw-kpi-label">Comparative county-wide vocabulary survey</div>
+      <div class="fw-kpi-value">2-way</div>
+      <div class="fw-kpi-label">Register tone system (High vs. Low)</div>
     </div>
   </div>
 
-  <h3 class="fw-subhead">Data Collection &amp; Corpus Breakdown</h3>
+  <h3 class="fw-subhead">Data Collection Summary</h3>
   <div class="fw-syllabus">
     <div class="fw-syllabus__item">
-      <div class="fw-syllabus__speaker"><span>1. Lexical Documentation</span></div>
+      <div class="fw-syllabus__speaker"><span>1. Lexical Data</span></div>
       <p>
-        <strong>Vocabulary corpus (4,200 words):</strong> Comprehensive lexical records including hundreds of stem and verb alternations.
+        <strong>Vocabulary corpus (2,000 words):</strong> Documented with both IPA transcriptions and high-quality audio recordings.
       </p>
     </div>
 
     <div class="fw-syllabus__item">
-      <div class="fw-syllabus__speaker"><span>2. Spontaneous Speech &amp; Transcription</span></div>
+      <div class="fw-syllabus__speaker"><span>2. Discourse Data</span></div>
       <p>
-        <strong>Raw audio archive (10 hours):</strong> Monologues, two-person dialogues, and multi-person conversations covering fables, daily life, local customs, history, and culture.<br>
-        <strong>Annotated subset (3 hours):</strong> Transcribed and labelled recordings prepared for phonological and discourse analysis.
+        <strong>Oral recordings (~2 hours):</strong> Covering traditional local life, oral history, religious practices, and ethnobotanical knowledge (local crops and flora).
       </p>
     </div>
 
     <div class="fw-syllabus__item">
-      <div class="fw-syllabus__speaker"><span>3. Morphosyntactic Elicitation (482 pp. total)</span></div>
+      <div class="fw-syllabus__speaker"><span>3. Visual Documentation</span></div>
       <p>
-        <strong>Case system examples:</strong> 18 pages of supplementary elicitation.<br>
-        <strong>Valency examples:</strong> 96 pages of supplementary elicitation.<br>
-        <strong>Auxiliary examples:</strong> 135 pages of supplementary elicitation.<br>
-        <strong>Thematic elicitation:</strong> 233 pages covering additional grammatical and semantic domains.
+        <strong>Video archive (5+ hours):</strong> Documenting archaeological excavations, livestock management, folktales, historical narratives, and major cultural events including the Mazhi Festival, traditional Tibetan weddings, and the Chajian Festival.
+      </p>
+    </div>
+  </div>
+
+  <h3 class="fw-subhead">Preliminary Linguistic Findings</h3>
+  <div class="fw-syllabus">
+    <div class="fw-syllabus__item">
+      <div class="fw-syllabus__speaker"><span>Phonology &amp; Tonogenesis</span></div>
+      <p>
+        Identified as a distinct Tibetic variety on the eastern margin of the Tibetan Plateau, with general mutual intelligibility within roughly a 30 km radius. Compared with Classical Tibetan, phonology shows marked simplification, including a two-register tonal system (High vs. Low).
       </p>
     </div>
 
-  <div class="fw-syllabus" style="margin-top: 0.9rem;">
     <div class="fw-syllabus__item">
-      <div class="fw-syllabus__speaker"><span>Valley Varieties</span></div>
-      <p>Including the Heye and Zharu dialects.</p>
+      <div class="fw-syllabus__speaker"><span>Stratification &amp; Contact</span></div>
+      <p>
+        Maintains close genetic and contact ties with Baima and Lower Thebo, preserving strata shared with both—suggesting an intermediate taxonomic position—alongside Amdo-specific layers from contact.
+      </p>
+    </div>
+
+    <div class="fw-syllabus__item">
+      <div class="fw-syllabus__speaker"><span>Internal Sub-dialects</span></div>
+      <p>
+        Subdividable into three to four varieties: <strong>Lower Jiuzhaigou</strong> (Congya accent), <strong>Upper Jiuzhaigou</strong> (Zhangzha accent), and <strong>Valley Varieties</strong> (including the Heye and Zharu dialects).
+      </p>
     </div>
   </div>
 
@@ -78,7 +92,7 @@ nav: false
     <img src="{{ '/assets/img/fieldwork_zitsadegu_bottom.jpg' | relative_url }}" alt="Zitsadegu fieldwork archive view" loading="lazy">
   </figure>
 
-    <h3 class="fw-subhead">Funding &amp; Project Context</h3>
+  <h3 class="fw-subhead">Funding &amp; Project Context</h3>
   <div class="fw-syllabus">
     <div class="fw-syllabus__item">
       <div class="fw-syllabus__speaker"><span><a href="https://www.nsf.gov/awardsearch/show-award?AWD_ID=2345184">Long-Term Nature Reserve Human Interaction</a> (NSF)</span></div>
