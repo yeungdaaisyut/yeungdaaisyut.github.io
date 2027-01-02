@@ -129,6 +129,7 @@ More specifically, I study word prosody from a cross-linguistic perspective, wit
       <span class="ri-tag ri-tech-strong">BEAUTi2 / BEAST2 / Tracer</span>
       <span class="ri-tag ri-tech">MATLAB (basic)</span>
       <span class="ri-tag ri-tech">LaTeX</span>
+      <span class="ri-tag ri-tech-strong">Python</span>
       <span class="ri-tag ri-tech">HTML</span>
     </div>
   </div>
