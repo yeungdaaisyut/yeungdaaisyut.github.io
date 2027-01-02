@@ -17,7 +17,7 @@ nav: false
   <figure class="fw-hero-banner">
     <img src="{{ '/assets/img/fieldwork_zitsadegu_head.jpeg' | relative_url }}" alt="Fieldwork documentation session in Jiuzhaigou (Zitsadegu)" loading="eager">
     <figcaption class="fw-caption-note">
-      (A young native speaker fluent in Mandarin assists in relaying elicitation prompts to his grandmother, a fluent elder speaker with limited or no Mandarin proficiency.)
+      (Fieldwork collaboration with a local living Buddha / incarnate lama.)
     </figcaption>
   </figure>
 
